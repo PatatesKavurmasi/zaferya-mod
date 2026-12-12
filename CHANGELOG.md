@@ -4,6 +4,13 @@ Her sürümün notları [Sürümler](../../releases) sayfasında da var.
 
 <!-- YENI_SURUMLER -->
 
+## v1.01 - Oyun başında yenilme hatası düzeltildi
+
+- Lekmap'te bazı haritalarda bir uygarlığa hiç başlangıç yeri verilmiyor ve oyuncu oyunun başında yenilmiş sayılıyordu. Bu Lekmap'te eskiden beri olan bir hataydı; v1'deki deniz devleti düzeltmesi bunu çok daha sık tetikliyordu. İkisi de düzeltildi.
+- Deniz devletlerine kıyı başlangıcı artık yalnızca gerçekten kıyısı olan bölgelerde aranıyor.
+- Deniz devleti eklemelerinde bir hata çıkarsa harita oluşturma artık durmuyor, normal Lekmap haritası oluşuyor.
+
+
 ## v1 - Zaferya Mod - ilk herkese açık sürüm
 
 - Paketin adı artık Zaferya Mod; GitHub sayfası herkese açık. Sürüm numaraları v1'den başlıyor: küçük değişiklikler v1.01, v1.02..., büyük değişiklikler v2, v3...
