@@ -1,0 +1,55 @@
+# Değişiklikler
+
+Her sürümün notları [Sürümler](../../releases) sayfasında da var.
+
+<!-- YENI_SURUMLER -->
+
+## v1 - Zaferya Mod - ilk herkese açık sürüm
+
+- Paketin adı artık Zaferya Mod; GitHub sayfası herkese açık. Sürüm numaraları v1'den başlıyor: küçük değişiklikler v1.01, v1.02..., büyük değişiklikler v2, v3...
+- Kurulum programını kullanmak istemeyenler, sürümdeki zip dosyasını indirip elle kurabilir (adımlar GitHub sayfasında).
+- Ana menünün en altında kurulu sürüm yazıyor ve GitHub'daki son sürümle karşılaştırılıyor; eskiyse kırmızı uyarı çıkıyor.
+- Gerçek oyuncularla ticaret yaparken arkada karşı tarafın büyük lider tablosu görünüyor; ticaret paneli sağda, yapay zekâ ticaret ekranına benzer şekilde.
+
+
+## v1 öncesi test sürümleri (Aralık 2026)
+
+Bu sürümler sadece aile içinde dağıtıldı. Sürüm numarası tarihti.
+
+### 12 Aralık 2026: Büyük ticaret ekranı
+- Gerçek oyuncularla ticaret yaparken arkada karşı tarafın büyük lider tablosu görünüyor; ticaret paneli sağda, yapay zekâ ticaret ekranına benzer şekilde.
+- Ana menünün en altında Lekmod'un değil, bu paketin sürümü yazıyor.
+
+### 12 Aralık 2026: Deniz devletleri düzeltmesi
+- Lekmap'te kıyıda başlaması gereken uygarlıklar artık karada doğmuyor. Harita bir bölgeye kıyı başlangıcı veremediğinde bunu yine de "kıyı" sayıyordu; artık saymıyor. Deniz devleti yine karada kalırsa, kıyıda başlayan ve kıyıya ihtiyacı olmayan bir uygarlıkla yeri değiştiriliyor.
+- Deniz devletinin bölgesine verilen lüks kaynağı artık her zaman bir deniz lüksü (İnci, Balina, Yengeç, Mercan).
+- Kıyıdaki başkentin 3 hücre yakınında hiç Balık yoksa 1 Balık ekleniyor.
+
+### 12 Aralık 2026: Sol lider listesi düzeltmesi
+- Lider listesi solda dururken bir liderin üstüne gelince çıkan bilgi kutusunun portresi artık kutunun sağında; ekranın dışına taşmıyor.
+
+### 11 Aralık 2026: Kurulum ekranı
+- Kurulum programı kendini de güncelliyor.
+- Yeni görünüm: lider kartları, kurulum ve sürüm notları ayrı sekmelerde.
+- İndirmeden sonraki ayrıntılar kapalı bir başlık altında.
+
+### 11 Aralık 2026: Araf ve deniz lüksü dengesi
+- Araf: Kabristan ek olarak +1 Yiyecek ve +1 Mutluluk veriyor.
+- Zaferya ve Khalkedonia: kıyıdaki başkentin yakınında hiç deniz lüksü yoksa 1 tane ekleniyor.
+
+### 11 Aralık 2026: Voldmark dengesi ve deniz devletleri
+- Voldmark: nehir hücrelerindeki +1 Yiyecek kaldırıldı, sadece +1 Üretim kaldı.
+- Voldmark: renkler beyaz zemin üzerinde altın sembol oldu.
+- Kurulum programında bütün uygarlıkların özelliklerini gösteren bölüm.
+
+### 11 Aralık 2026: Yeni uygarlık: Khalkedonia (Burakius)
+- Khalkedonia eklendi; lider Burakius, başkent Kalkedon.
+- Kıyı Kenti, Bahçe Feneri (Deniz Feneri yerine), Khalkedon Donanması (Fırkateyn yerine).
+
+### 11 Aralık 2026: Voldmark ve Göktürk güncellemesi
+- Voldmark: altın-beyaz renkler, Türkçe şehir adları.
+- Göktürk: kervan bonusu kaldırıldı; ovalar +1 Yiyecek ve +1 İnanç veriyor.
+
+### 10 Aralık 2026: İlk GitHub sürümü
+- Kurulum programı yeni sürümleri GitHub'dan kendisi bulup indiriyor.
+- İçerik: Lekmod + Zaferya, Voldmark, Göktürk Kağanlığı, Araf + EUI + Lekmap + Türkçe yama.
