@@ -4,6 +4,11 @@ Her sürümün notları [Sürümler](../../releases) sayfasında da var.
 
 <!-- YENI_SURUMLER -->
 
+## v1.02 - Oyun başında yenilme hatası (asıl sebep) düzeltildi
+
+- v1 ve v1.01'de Lekmap haritaları oluşturulurken deniz devleti eklemesinden dolayı bir hata çıkıyor, harita yarım kalıyor ve oyuncular başlangıç yeri olmadan oyunun başında yenilmiş sayılıyordu. Hatanın asıl sebebi bulundu ve düzeltildi (bütün Lekmap haritaları için).
+
+
 ## v1.01 - Oyun başında yenilme hatası düzeltildi
 
 - Lekmap'te bazı haritalarda bir uygarlığa hiç başlangıç yeri verilmiyor ve oyuncu oyunun başında yenilmiş sayılıyordu. Bu Lekmap'te eskiden beri olan bir hataydı; v1'deki deniz devleti düzeltmesi bunu çok daha sık tetikliyordu. İkisi de düzeltildi.
