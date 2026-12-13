@@ -4,6 +4,13 @@ Her sürümün notları [Sürümler](../../releases) sayfasında da var.
 
 <!-- YENI_SURUMLER -->
 
+## v1.04 - Snövald artık gerçekten karda başlıyor
+
+- Snövald, harita oluşturulurken en soğuk başlangıç yerini alıyor (kutba en yakın, en çok kar ve tundra olan yer).
+- Başkentin 4 hücre çevresindeki çayır, ova ve çöller kara ya da tundraya dönüyor (yaklaşık 30-45 hücre). Kaynaklı hücrelere, vahalara ve başka oyuncuların başlangıç yerlerine dokunulmuyor.
+- Herkes güncellesin: sürümü farklı olan oyuna giremez.
+
+
 ## v1.03 - Yeni uygarlık: Snövald (Melih) + arayüz düzeltmeleri
 
 - Yeni uygarlık Snövald Jarllığı (lider Melih). Kar +2 Yiyecek +1 Üretim, tundra +1 Yiyecek; askerî kara birimleri karda ve tundrada iki kat hızlı; sınırları içinde karda/tundrada bekleyen düşman birimleri her tur 10 can kaybeder. Başkentin yakınında kar garantili. Özel bina Buz Mahzeni (Ambar yerine), özel birim Kayaklı Avcı (Tüfekçi yerine). Lider resmi şimdilik geçici.
