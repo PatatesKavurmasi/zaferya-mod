@@ -4,6 +4,16 @@ Her sürümün notları [Sürümler](../../releases) sayfasında da var.
 
 <!-- YENI_SURUMLER -->
 
+## v1.03 - Yeni uygarlık: Snövald (Melih) + arayüz düzeltmeleri
+
+- Yeni uygarlık Snövald Jarllığı (lider Melih). Kar +2 Yiyecek +1 Üretim, tundra +1 Yiyecek; askerî kara birimleri karda ve tundrada iki kat hızlı; sınırları içinde karda/tundrada bekleyen düşman birimleri her tur 10 can kaybeder. Başkentin yakınında kar garantili. Özel bina Buz Mahzeni (Ambar yerine), özel birim Kayaklı Avcı (Tüfekçi yerine). Lider resmi şimdilik geçici.
+- Sohbette alıcı listesinde artık oyuncu adı tam görünüyor.
+- Lobide Lekmod yazıları ve logosu yerine Zaferya Mod. Oyun adında artık Zaferya sürümü yazıyor; sürümü farklı olan oyuna giremez ve hangi sürüm gerektiği söylenir.
+- Binaların üzerinde çıkan "TXT_KEY_EUI_BUILT_IN_X_CITIES" yazısı düzeltildi.
+- Mod güncel değilse ana menüde kocaman yanıp sönen bir uyarı ve bir uyarı penceresi çıkar.
+- Önemli: Bu sürümü kuranlar eski sürümdekilerle aynı oyuna giremez. Herkes güncellesin!
+
+
 ## v1.02 - Oyun başında yenilme hatası (asıl sebep) düzeltildi
 
 - v1 ve v1.01'de Lekmap haritaları oluşturulurken deniz devleti eklemesinden dolayı bir hata çıkıyor, harita yarım kalıyor ve oyuncular başlangıç yeri olmadan oyunun başında yenilmiş sayılıyordu. Hatanın asıl sebebi bulundu ve düzeltildi (bütün Lekmap haritaları için).
