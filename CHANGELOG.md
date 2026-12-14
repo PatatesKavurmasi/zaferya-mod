@@ -4,6 +4,15 @@ Her sürümün notları [Sürümler](../../releases) sayfasında da var.
 
 <!-- YENI_SURUMLER -->
 
+## v1.05 - Melih'in uygarlığı artık Valerian, kendi resmiyle
+
+- Snövald'ın adı Valerian Jarllığı oldu (başkent Valerian). Özellikleri aynı.
+- Melih'in lider ekranı, açılış ekranı ve ikonu artık kendi tablosundan (geçici Harald resmi kalktı).
+- Kurulum programında Valerian'ın lider kartı da var (6 kart).
+- Kurulum programı artık 1600x900 açılıyor (ekran daha küçükse ekrana sığacak kadar) ve ekranın ortasında.
+- Herkes güncellesin: sürümü farklı olan oyuna giremez.
+
+
 ## v1.04 - Snövald artık gerçekten karda başlıyor
 
 - Snövald, harita oluşturulurken en soğuk başlangıç yerini alıyor (kutba en yakın, en çok kar ve tundra olan yer).
