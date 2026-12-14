@@ -1,13 +1,13 @@
 # Zaferya Mod
 
-*Sid Meier's Civilization V* için bir aile ve arkadaş modu. [Lekmod](https://github.com/EnormousApplePie/Lekmod) temel alınarak yapıldı. Lekmod'a altı yeni uygarlık, birkaç harita ve arayüz düzeltmesi ve tam Türkçe çeviri ekliyor. Biz bu modu kendi aramızda çok oyunculu oynamak için yaptık. Herkese açık olmasının sebebi, kurulum programının ve oyunun yeni sürümleri kendiliğinden bulabilmesi.
+*Sid Meier's Civilization V* için bir aile ve arkadaş modu. [Lekmod](https://github.com/EnormousApplePie/Lekmod) temel alınarak yapıldı. Lekmod'a yedi yeni uygarlık, birkaç harita ve arayüz düzeltmesi ve tam Türkçe çeviri ekliyor. Biz bu modu kendi aramızda çok oyunculu oynamak için yaptık. Herkese açık olmasının sebebi, kurulum programının ve oyunun yeni sürümleri kendiliğinden bulabilmesi.
 
-*A family-and-friends mod for Civilization V, built on [Lekmod](https://github.com/EnormousApplePie/Lekmod). It adds six custom civilizations, some map and interface fixes and a full Turkish translation. All credit for Lekmod goes to its authors (see "Teşekkürler / Credits" below).*
+*A family-and-friends mod for Civilization V, built on [Lekmod](https://github.com/EnormousApplePie/Lekmod). It adds seven custom civilizations, some map and interface fixes and a full Turkish translation. All credit for Lekmod goes to its authors (see "Teşekkürler / Credits" below).*
 
-| | | | | | |
-|:-:|:-:|:-:|:-:|:-:|:-:|
-| ![Zaferya](docs/kart1.jpg) | ![Voldmark](docs/kart2.jpg) | ![Göktürk](docs/kart3.jpg) | ![Araf](docs/kart4.jpg) | ![Khalkedonia](docs/kart5.jpg) | ![Valerian](docs/kart6.jpg) |
-| **Zaferya**<br>Zafer | **Voldmark**<br>Ahmet | **Göktürk**<br>Kerem Han | **Araf**<br>Emir | **Khalkedonia**<br>Burakius | **Valerian**<br>Melih |
+| | | | | | | |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| ![Zaferya](docs/kart1.jpg) | ![Voldmark](docs/kart2.jpg) | ![Göktürk](docs/kart3.jpg) | ![Araf](docs/kart4.jpg) | ![Khalkedonia](docs/kart5.jpg) | ![Valerian](docs/kart6.jpg) | ![Altay](docs/kart7.jpg) |
+| **Zaferya**<br>Zafer | **Voldmark**<br>Ahmet | **Göktürk**<br>Kerem Han | **Araf**<br>Emir | **Khalkedonia**<br>Burakius | **Valerian**<br>Melih | **Altay**<br>Kaya Bey |
 
 ## Uygarlıklar
 
@@ -41,6 +41,11 @@
 - *Kara Kış:* Kar +2 Yiyecek +1 Üretim, tundra +1 Yiyecek. Askerî kara birimleri karda ve tundrada iki kat hızlı. Sınırları içinde karda ya da tundrada bekleyen düşman birimleri her tur 10 can kaybeder. Haritanın en soğuk başlangıç yerini alır, başkentinin çevresi kara ve tundraya döner.
 - *Buz Mahzeni* (Ambar yerine): Ek olarak +1 Üretim ve +1 Mutluluk.
 - *Kayaklı Avcı* (Tüfekçi yerine): Karda, tundrada ve tepelerde +%25 güç ve iki kat hareket.
+
+**Altay Yurdu** (lider: Kaya Bey, başkent Üç-Sümer)
+- *Sırt Hattı:* Tek şehirle oynar: Yerleşimci üretemez, ilhak edemez, ele geçirdiği şehirleri yerle bir eder. Tepeler +1 Yiyecek ve +1 Kültür, tepelerde hareket cezası yok. Başkentin sınırı 4. ve 5. halkadaki tepe ve kaynak hücrelerini de kendine katar. Haritanın en tepelik başlangıcını alır.
+- *Kaya Kalesi* (işçinin özel iyileştirmesi, en baştan): Sadece tepeye, yan yana olmaz. +2 Üretim, +1 Bilim; üstündeki birime +5 can, yanındaki düşmana 10 hasar.
+- *Altay Nişancısı* (Kompozit Okçu yerine): Tepedeyken menzilli saldırıya +%10, tepede savunmada +%10; yükseltince korunur.
 
 Bütün değişikliklerin sürüm sürüm listesi: [CHANGELOG.md](CHANGELOG.md)
 
