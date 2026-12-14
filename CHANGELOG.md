@@ -4,6 +4,16 @@ Her sürümün notları [Sürümler](../../releases) sayfasında da var.
 
 <!-- YENI_SURUMLER -->
 
+## v1.06 - Yeni uygarlık: Altay Yurdu
+
+- Altay Yurdu (başkent Üç-Sümer, lider şimdilik "Kaya Bey"): tek şehirle oynar. Yerleşimci üretemez, ilhak edemez, ele geçirdiği şehirleri yerle bir eder.
+- Sırt Hattı: tepeler +1 Yiyecek +1 Kültür, tepelerde hareket cezası yok; başkent 4-5. halkadaki tepe ve kaynak hücrelerini sınırına katar. Haritanın en tepelik yerinde doğar.
+- Kaya Kalesi: işçiler en baştan tepeye kurabilir. +2 Üretim +1 Bilim, üstündeki birime +5 can, yanındaki düşmana 10 hasar.
+- Altay Nişancısı (Kompozit Okçu yerine): tepedeyken +%10 menzilli saldırı, tepede +%10 savunma.
+- Kurulum programında 7. lider kartı.
+- Herkes güncellesin: sürümü farklı olan oyuna giremez.
+
+
 ## v1.05 - Melih'in uygarlığı artık Valerian, kendi resmiyle
 
 - Snövald'ın adı Valerian Jarllığı oldu (başkent Valerian). Özellikleri aynı.
