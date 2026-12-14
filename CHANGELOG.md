@@ -4,6 +4,16 @@ Her sürümün notları [Sürümler](../../releases) sayfasında da var.
 
 <!-- YENI_SURUMLER -->
 
+## v1.07 - Yeni uygarlık: Leş Diyarı
+
+- Leş Diyarı (lider Ahmet Sabbah, siyah ve zehir yeşili). Lider resmi şimdilik geçici (Attila).
+- Gölge Yolları: başka bir büyük uygarlığa giden her Kervan ve Kargo Gemisi yolu, her tur onların bildiği bir teknolojinin %5'ini sızdırır.
+- Gölge Tüccar (Kervansaray yerine): daha uzun ve daha kazançlı ticaret yolları, atlı birimlere +15 deneyim.
+- Nazgûl (Şövalye yerine): 24 güç, 5 hareket. Saldırdığı tur yanındaki yaralı düşmanlar korkar ve %35 ihtimalle ölür.
+- Kurulum programında 8. lider kartı.
+- Herkes güncellesin: sürümü farklı olan oyuna giremez.
+
+
 ## v1.06 - Yeni uygarlık: Altay Yurdu
 
 - Altay Yurdu (başkent Üç-Sümer, lider şimdilik "Kaya Bey"): tek şehirle oynar. Yerleşimci üretemez, ilhak edemez, ele geçirdiği şehirleri yerle bir eder.
