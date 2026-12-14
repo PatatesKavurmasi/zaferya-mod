@@ -1,13 +1,13 @@
 # Zaferya Mod
 
-*Sid Meier's Civilization V* için bir aile ve arkadaş modu. [Lekmod](https://github.com/EnormousApplePie/Lekmod) temel alınarak yapıldı. Lekmod'a beş yeni uygarlık, birkaç harita ve arayüz düzeltmesi ve tam Türkçe çeviri ekliyor. Biz bu modu kendi aramızda çok oyunculu oynamak için yaptık. Herkese açık olmasının sebebi, kurulum programının ve oyunun yeni sürümleri kendiliğinden bulabilmesi.
+*Sid Meier's Civilization V* için bir aile ve arkadaş modu. [Lekmod](https://github.com/EnormousApplePie/Lekmod) temel alınarak yapıldı. Lekmod'a altı yeni uygarlık, birkaç harita ve arayüz düzeltmesi ve tam Türkçe çeviri ekliyor. Biz bu modu kendi aramızda çok oyunculu oynamak için yaptık. Herkese açık olmasının sebebi, kurulum programının ve oyunun yeni sürümleri kendiliğinden bulabilmesi.
 
-*A family-and-friends mod for Civilization V, built on [Lekmod](https://github.com/EnormousApplePie/Lekmod). It adds five custom civilizations, some map and interface fixes and a full Turkish translation. All credit for Lekmod goes to its authors (see "Teşekkürler / Credits" below).*
+*A family-and-friends mod for Civilization V, built on [Lekmod](https://github.com/EnormousApplePie/Lekmod). It adds six custom civilizations, some map and interface fixes and a full Turkish translation. All credit for Lekmod goes to its authors (see "Teşekkürler / Credits" below).*
 
-| | | | | |
-|:-:|:-:|:-:|:-:|:-:|
-| ![Zaferya](docs/kart1.jpg) | ![Voldmark](docs/kart2.jpg) | ![Göktürk](docs/kart3.jpg) | ![Araf](docs/kart4.jpg) | ![Khalkedonia](docs/kart5.jpg) |
-| **Zaferya**<br>Zafer | **Voldmark**<br>Ahmet | **Göktürk**<br>Kerem Han | **Araf**<br>Emir | **Khalkedonia**<br>Burakius |
+| | | | | | |
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| ![Zaferya](docs/kart1.jpg) | ![Voldmark](docs/kart2.jpg) | ![Göktürk](docs/kart3.jpg) | ![Araf](docs/kart4.jpg) | ![Khalkedonia](docs/kart5.jpg) | ![Valerian](docs/kart6.jpg) |
+| **Zaferya**<br>Zafer | **Voldmark**<br>Ahmet | **Göktürk**<br>Kerem Han | **Araf**<br>Emir | **Khalkedonia**<br>Burakius | **Valerian**<br>Melih |
 
 ## Uygarlıklar
 
@@ -36,6 +36,11 @@
 - *Kıyı Kenti:* Kıyıda kurulan her şehir 2 nüfusla başlar. Kıyıdaki başkentin yakınında en az 1 deniz lüksü ve 1 Balık garantidir.
 - *Bahçe Feneri* (Deniz Feneri yerine): Ek olarak şehrin kıyı hücrelerine +1 Kültür ve +1 Üretim.
 - *Khalkedon Donanması* (Fırkateyn yerine): Menzili 3, %15 daha ucuz.
+
+**Valerian Jarllığı** (lider: Melih)
+- *Kara Kış:* Kar +2 Yiyecek +1 Üretim, tundra +1 Yiyecek. Askerî kara birimleri karda ve tundrada iki kat hızlı. Sınırları içinde karda ya da tundrada bekleyen düşman birimleri her tur 10 can kaybeder. Haritanın en soğuk başlangıç yerini alır, başkentinin çevresi kara ve tundraya döner.
+- *Buz Mahzeni* (Ambar yerine): Ek olarak +1 Üretim ve +1 Mutluluk.
+- *Kayaklı Avcı* (Tüfekçi yerine): Karda, tundrada ve tepelerde +%25 güç ve iki kat hareket.
 
 Bütün değişikliklerin sürüm sürüm listesi: [CHANGELOG.md](CHANGELOG.md)
 
