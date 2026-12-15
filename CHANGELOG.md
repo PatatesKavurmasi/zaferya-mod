@@ -4,6 +4,14 @@ Her sürümün notları [Sürümler](../../releases) sayfasında da var.
 
 <!-- YENI_SURUMLER -->
 
+## v1.08 - Leş Diyarı'nın lideri artık Witch King
+
+- Ahmet Sabbah'ın lider ekranı, açılış ekranı ve ikonu artık Yüzüklerin Efendisi'ndeki Witch King (geçici Attila resmi kalktı).
+- Kurulum programındaki Leş Diyarı kartı da Witch King oldu.
+- Oyun kuralları değişmedi.
+- Herkes güncellesin: sürümü farklı olan oyuna giremez.
+
+
 ## v1.07 - Yeni uygarlık: Leş Diyarı
 
 - Leş Diyarı (lider Ahmet Sabbah, siyah ve zehir yeşili). Lider resmi şimdilik geçici (Attila).
